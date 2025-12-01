@@ -1,0 +1,34 @@
+# .NET Core
+*.dll
+*.pdb
+*.exe
+*.dll.config
+*.zip
+*.vs
+*.user
+*.userprefs
+*.suo
+*.cache
+*~
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# VS Code IntelliCode
+.vscode-insiders/
